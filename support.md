@@ -33,6 +33,22 @@ and preferences sync automatically.
 Refunds are handled by Apple at
 [reportaproblem.apple.com](https://reportaproblem.apple.com).
 
+## Reporting a problem
+
+A log helps us find what went wrong:
+
+1. Click the Flyby icon in the menu bar and choose **Show Log Files**.
+2. Finder opens with today's log selected. Attach it to your email, along with
+   the log from the day the problem happened if it was earlier.
+
+Logs stay on your Mac and are only sent if you attach them yourself. They
+include the titles of meetings and nudges that Flyby showed, so look through
+them first and remove anything you'd rather not share.
+
+If Flyby crashed, macOS can send the crash report to us automatically: turn on
+**Share with App Developers** in System Settings → Privacy & Security →
+Analytics & Improvements.
+
 ## Privacy
 
 Flyby collects no data. Read the full [privacy policy](../privacy/).
